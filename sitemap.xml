@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: replace YOUR-DOMAIN.example with your real domain -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://YOUR-DOMAIN.example/index.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/tools/christmas-countdown.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/tools/secret-santa.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/tools/gift-budget-calculator.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/tools/christmas-dinner-cost.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/tools/holiday-tip-calculator.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/tools/shipping-deadlines.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/stocking-stuffers.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/last-minute-gifts.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/elf-on-the-shelf-ideas.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/christmas-cookies.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/christmas-movies.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/gift-ideas-for-him.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/guides/gift-ideas-for-her.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/privacy.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/about.html</loc></url>
+<url><loc>https://YOUR-DOMAIN.example/contact.html</loc></url>
+</urlset>
