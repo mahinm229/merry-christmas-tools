@@ -28,4 +28,11 @@ input:focus,select:focus,textarea:focus,a:focus,button:focus{outline:3px solid #
 .ad-slot span{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}
 .site-footer{margin-top:48px;background:#052e16;color:#dcfce7;padding:28px 0}
 .site-footer a{color:#fff}.site-footer .ad-slot{background:transparent}
+.ss-name-grid{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.ss-name-btn{margin:0;min-height:48px}
+.ss-name-btn[aria-pressed="true"]{background:var(--green);color:#fff}
+.ss-reveal-name{font-size:1.8rem;font-weight:800;color:var(--green);margin:.2em 0}
+.privacy-note{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:12px}
+#ss-share{margin-top:20px}
+#ss-link{font-size:.9rem}
 @media(min-width:760px){h1{font-size:2.6rem}.hero{padding:64px 0 32px}}
